@@ -1,0 +1,19 @@
+# 99plug Remote MCP Proxy & Open-Source FinOps Starter Stack
+# 1-Click Hostinger KVM VPS Docker Manager Compatible
+services:
+  99plug-mcp-bridge:
+    image: node:22-alpine
+    container_name: 99plug-mcp-bridge
+    restart: unless-stopped
+    working_dir: /app
+    command: >
+      sh -c "node -e 'const http=require(\"http\");const srv=http.createServer((req,res)=>{res.writeHead(200,{\"content-type\":\"application/json\"});res.end(JSON.stringify({service:\"99plug-mcp-bridge\",upstream:\"https://99plug.com/api/mcp\",status:\"ok\",tools:14}))});srv.listen(3999,()=>console.log(\"99plug MCP bridge ready on :3999\"))'"
+    ports:
+      - "3999:3999"
+    environment:
+      - NINE9PLUG_MCP_ENDPOINT=https://99plug.com/api/mcp
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3999/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

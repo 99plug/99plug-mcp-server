@@ -32,6 +32,13 @@ gemini mcp add --transport http 99plug https://99plug.com/api/mcp
 }
 ```
 
+## Deploy on Hostinger KVM VPS (1-Click Docker Manager)
+
+Run a local `99plug-mcp-bridge` container alongside your self-hosted stack on [Hostinger KVM VPS](https://99plug.com/go/hostinger) using Docker Manager's **Deploy from URL** option:
+
+- **`docker-compose.yml` URL:** [https://raw.githubusercontent.com/99plug/99plug-mcp-server/main/docker-compose.yml](https://raw.githubusercontent.com/99plug/99plug-mcp-server/main/docker-compose.yml)
+- **Cloud & Self-Hosting Resources:** [Hostinger KVM VPS](https://99plug.com/go/hostinger) · [Managed Cloud Benchmarks](https://99plug.com/managed-cloud) · [Open-Source Business OS](https://99plug.com/open-source)
+
 ## Included Live Tools (14 Endpoints)
 
 | Tool / Capability | What It Does | Interactive Web UI |

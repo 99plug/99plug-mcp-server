@@ -1,6 +1,8 @@
 # 99plug Remote MCP Server & Starter Kit
 
 [![Audited on 99plug](https://99plug.com/api/v1/badge?label=99plug%20Remote%20MCP&value=14%20Live%20Tools%20%C2%B7%20Free&color=emerald)](https://99plug.com/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-99plug-99plug-mcp-server-c3e2b3b8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-99plug-99plug-mcp-server-c3e2b3b8)
+
 
 Connect **Claude Code**, **Google Gemini CLI**, **Cursor**, **Windsurf**, or any Model Context Protocol (MCP) host to **99plug.com's 14 live FinOps, SaaS pricing, Orama fuzzy search, and 100-repo Open-Source Replacement tools** — zero API keys required.
 
